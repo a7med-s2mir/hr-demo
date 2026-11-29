@@ -1,0 +1,6 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>HR Portal (demo)</title><link rel="stylesheet" href="style.css"></head><body>
+<header><b>HR Portal <small>demo</small></b><nav><button class="on" data-v="emp">Employees</button><button data-v="lv">Leave requests</button></nav></header>
+<main><div class="stats" id="st"></div>
+<section id="emp"><div class="tb"><input id="q" placeholder="Search by name or role"><select id="dep"><option value="">All departments</option></select></div><div id="grid"></div></section>
+<section id="lv" hidden><form id="f"><select id="who"></select><select id="ty"><option>Annual</option><option>Sick</option><option>Unpaid</option></select><input id="days" type="number" min="1" max="30" value="2"><button>Request</button></form><table><thead><tr><th>Employee</th><th>Type</th><th>Days</th><th>Status</th><th></th></tr></thead><tbody id="rows"></tbody></table></section></main>
+<script src="app.js"></script></body></html>
